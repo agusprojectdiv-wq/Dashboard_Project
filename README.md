@@ -1,2 +1,2 @@
 # Dashboard_Project
-ini proyek untuk pengembangan dashboard project management
+ini contoh aja, gak usah dibuka lagi pas sedang pengedekan
